@@ -1,28 +1,28 @@
 {
  "Hackfleisch": {
-  "markt": "Lidl",
-  "produkt": "Hackfleisch Gemischt XXL",
-  "beschreibung": "Frisches Hackfleisch, gemischt  Je 800 g",
-  "preis": 4.99,
+  "markt": "REWE Center",
+  "produkt": "Hackfleisch gemischt",
+  "beschreibung": "von Rind und Schwein, je 100 g",
+  "preis": 0.89,
   "alt": null,
-  "grundpreis": 6.24,
+  "grundpreis": 8.9,
   "menge": 1.0,
   "einheit": "kg",
-  "von": "2026-11-22",
-  "bis": "2026-11-28",
+  "von": "2026-11-29",
+  "bis": "2026-12-05",
   "suche": "Hackfleisch"
  },
  "Butter": {
   "markt": "Lidl",
-  "produkt": "Butter",
-  "beschreibung": "Gekühlt. Je 250 g",
-  "preis": 0.99,
+  "produkt": "Extra Butter XXL",
+  "beschreibung": "Versch. Sorten. Gekühlt. Je 400 g",
+  "preis": 1.99,
   "alt": null,
-  "grundpreis": 3.96,
+  "grundpreis": 4.97,
   "menge": 1.0,
   "einheit": "kg",
-  "von": "2026-11-22",
-  "bis": "2026-11-28",
+  "von": "2026-11-29",
+  "bis": "2026-12-05",
   "suche": "Butter"
  }
 }
