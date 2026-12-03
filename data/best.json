@@ -1,28 +1,28 @@
 {
  "Hackfleisch": {
   "markt": "Lidl",
-  "produkt": "Hackfleisch Gemischt XXL",
-  "beschreibung": "70 % Schwein, 30 % Rind. Je 1,2 kg",
-  "preis": 6.99,
+  "produkt": "Hähnchen-Hackfleisch XXL",
+  "beschreibung": "Gewürzt. Je 800 g",
+  "preis": 4.99,
   "alt": null,
-  "grundpreis": 5.83,
+  "grundpreis": 6.24,
   "menge": 1.0,
   "einheit": "kg",
-  "von": "2026-11-28",
-  "bis": "2026-12-12",
+  "von": "2026-12-02",
+  "bis": "2026-12-05",
   "suche": "Hackfleisch"
  },
  "Butter": {
   "markt": "Lidl",
-  "produkt": "Feine Butter",
-  "beschreibung": "Streichzart/  Versch. Sorten. Gekühlt. Je 250 g",
-  "preis": 0.95,
+  "produkt": "Extra Butter XXL",
+  "beschreibung": "Versch. Sorten. Gekühlt. Je 400 g",
+  "preis": 1.99,
   "alt": null,
-  "grundpreis": 3.8,
+  "grundpreis": 4.97,
   "menge": 1.0,
   "einheit": "kg",
-  "von": "2026-11-28",
-  "bis": "2026-12-12",
+  "von": "2026-11-29",
+  "bis": "2026-12-05",
   "suche": "Butter"
  }
 }
