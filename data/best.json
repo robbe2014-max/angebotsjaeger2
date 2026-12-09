@@ -1,14 +1,14 @@
 {
  "Hackfleisch": {
   "markt": "Lidl",
-  "produkt": "Hackfleisch Gemischt XXL",
-  "beschreibung": "70 % Schwein, 30 % Rind. Je 1,2 kg",
-  "preis": 6.99,
+  "produkt": "Putenhackfleisch XXL",
+  "beschreibung": "Gewürzt. Je 1 kg",
+  "preis": 5.49,
   "alt": null,
-  "grundpreis": 5.83,
+  "grundpreis": 5.49,
   "menge": 1.0,
   "einheit": "kg",
-  "von": "2026-12-06",
+  "von": "2026-12-09",
   "bis": "2026-12-12",
   "suche": "Hackfleisch"
  },
