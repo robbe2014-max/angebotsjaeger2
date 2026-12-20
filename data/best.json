@@ -1,28 +1,28 @@
 {
  "Hackfleisch": {
-  "markt": "ALDI SÜD",
-  "produkt": "Gemischtes Hackfleisch XXL",
-  "beschreibung": "Aus 50 % Rindfleisch und 50 % Schweinefleisch; 1-kg-Packung",
-  "preis": 6.99,
+  "markt": "Lidl",
+  "produkt": "Hackfleisch Gemischt XXL",
+  "beschreibung": "70 % Schwein, 30 % Rind. Je 1,2 kg",
+  "preis": 5.99,
   "alt": null,
-  "grundpreis": 6.99,
+  "grundpreis": 4.99,
   "menge": 1.0,
   "einheit": "kg",
-  "von": "2026-12-13",
-  "bis": "2026-12-19",
+  "von": "2026-12-20",
+  "bis": "2026-12-24",
   "suche": "Hackfleisch"
  },
  "Butter": {
   "markt": "REWE",
-  "produkt": "Butter-Toast",
-  "beschreibung": "je 500-g-Pckg.",
-  "preis": 1.29,
+  "produkt": "Feine Butter",
+  "beschreibung": "oder Streichzart versch. Sorten, je 250-g-Pckg./Becher",
+  "preis": 0.99,
   "alt": null,
-  "grundpreis": 2.58,
+  "grundpreis": 3.96,
   "menge": 1.0,
   "einheit": "kg",
-  "von": "2026-12-13",
-  "bis": "2026-12-19",
+  "von": "2026-12-20",
+  "bis": "2026-12-24",
   "suche": "Butter"
  }
 }
