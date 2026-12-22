@@ -13,15 +13,15 @@
   "suche": "Hackfleisch"
  },
  "Butter": {
-  "markt": "REWE",
-  "produkt": "Feine Butter",
-  "beschreibung": "oder Streichzart versch. Sorten, je 250-g-Pckg./Becher",
-  "preis": 0.99,
+  "markt": "Lidl",
+  "produkt": "Butter",
+  "beschreibung": "Gekühlt. Je 250 g",
+  "preis": 0.95,
   "alt": null,
-  "grundpreis": 3.96,
+  "grundpreis": 3.8,
   "menge": 1.0,
   "einheit": "kg",
-  "von": "2026-12-20",
+  "von": "2026-12-22",
   "bis": "2026-12-24",
   "suche": "Butter"
  }
